@@ -6,7 +6,7 @@ import torch.utils.data as Data
 from LeNext import LeNet
 
 def test_data_process():
-    test_dataset = FashionMNIST(root='./AlexNet/data/', train=False, transform=transforms.Compose([transforms.Resize(size = 28),transforms.ToTensor()]))
+    test_dataset = FashionMNIST(root='./LeNet/data/', train=False, transform=transforms.Compose([transforms.Resize(size = 28),transforms.ToTensor()]))
     test_loader = Data.DataLoader(dataset=test_dataset,
                                   batch_size=1,
                                   shuffle=True,
@@ -42,7 +42,7 @@ def test_process(model, test_loader):
 
      
 if __name__ == '__main__':
-    model = AlexNet()
+    model = LeNet()
     model.load_state_dict(torch.load('E:/pytorch/LeNet/best_wt_pth/best_wt.pth'))
     test_loader = test_data_process()
 
