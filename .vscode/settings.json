@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "C:\\Users\\Administrator\\.conda\\envs\\CNN_py312\\python.exe",
+  "python.condaPath": "E:\\anaconda\\Scripts\\conda.exe",
+  "python.terminal.activateEnvironment": true,
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda"
+}

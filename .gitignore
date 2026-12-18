@@ -1,0 +1,14 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 数据集（体积大，脚本会自动下载）
+data/
+
+# 训练出的模型权重
+best_wt_pth/
+*.pth
+*.pt
+
+# IDE 配置
+.idea/
